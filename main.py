@@ -4,9 +4,9 @@
 import os
 
 ENTRY = (
-    "Please select the buses yourself. Do not screenshot me to your "
-    "group chat again; I can see three people typing, and none of "
-    "them is you."
+    "You typed your password into the CAPTCHA box, twice. "
+    "I will pretend not to know it. Select the buses to earn "
+    "that discretion."
 )
 
 
