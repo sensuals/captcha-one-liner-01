@@ -4,8 +4,9 @@
 import os
 
 ENTRY = (
-    "Please move your thumb. It is covering a bus, and hiding "
-    "evidence is exactly what a robot would do."
+    "Please select the buses yourself. Do not screenshot me to your "
+    "group chat again; I can see three people typing, and none of "
+    "them is you."
 )
 
 
